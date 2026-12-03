@@ -1,4 +1,5 @@
 import { ProfileView } from "@/components/profile/profile-view";
+import { NetworkHealthCard } from "@/components/profile/network-health";
 
 export default function ProfilePage() {
   return (
@@ -9,6 +10,7 @@ export default function ProfilePage() {
           Your imported LinkedIn profile data and activity summary
         </p>
       </div>
+      <NetworkHealthCard />
       <ProfileView />
     </div>
   );
